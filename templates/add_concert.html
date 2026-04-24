@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>➕ Ajouter un concert</h2>
+
+<form method="POST">
+
+    <input name="titre" placeholder="Titre" class="form-control"><br>
+
+    <input name="lieu" placeholder="Lieu" class="form-control"><br>
+
+    <input type="date" name="date" class="form-control"><br>
+
+    <input name="image" placeholder="URL image" class="form-control"><br>
+
+    <button class="btn btn-success">Ajouter</button>
+
+</form>
+
+{% endblock %}

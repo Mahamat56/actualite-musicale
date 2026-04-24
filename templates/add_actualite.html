@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+            <h3>Ajouter une actualité</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                <div class="mb-3">
+                    <label class="form-label">Titre</label>
+                    <input type="text" name="titre" class="form-control" placeholder="Entrer le titre de l'actualité" required>
+                </div>
+
+                <!-- Contenu -->
+                <div class="mb-3">
+                    <label class="form-label">Contenu</label>
+                    <textarea name="contenu" class="form-control" rows="5" placeholder="Écrire l'actualité..." required></textarea>
+                </div>
+
+                <!-- Bouton -->
+                <button type="submit" class="btn btn-success">
+                    💾 Ajouter
+                </button>
+
+                <a href="/actualites" class="btn btn-secondary">
+                    Retour
+                </a>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

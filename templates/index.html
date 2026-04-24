@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="hero text-center">
+    <h1>🎤 Bienvenue sur ConcertsApp</h1>
+    <p>Découvrez les meilleurs concerts et actualités musicales</p>
+</div>
+
+<h3>🎟️ Concerts récents</h3>
+
+<div class="row">
+
+{% for concert in concerts %}
+
+<div class="col-md-4 mb-3">
+    <div class="card p-3">
+        <h5>{{ concert.titre }}</h5>
+        <p>📍 {{ concert.lieu }}</p>
+        <p>📅 {{ concert.date }}</p>
+
+        <a href="/reservation/{{ concert.id }}" class="btn btn-success btn-sm">
+            Réserver
+        </a>
+    </div>
+</div>
+
+{% endfor %}
+
+</div>
+
+<hr>
+
+<h3>📰 Actualités</h3>
+
+{% for a in actualites %}
+<div class="card p-3 mb-2">
+    <h5>{{ a.titre }}</h5>
+    <p>{{ a.contenu }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

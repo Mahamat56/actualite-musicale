@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+
+    <h2>🎤 Liste des concerts</h2>
+
+    <a href="/add_actualite" class="btn btn-primary">Ajouter une actualité</a>
+
+</div>
+
+<h2>📰 Actualités</h2>
+
+{% for a in actualites %}
+
+<div class="card mb-3">
+    <div class="card-body">
+
+        <h4>{{ a.titre }}</h4>
+        <p>{{ a.contenu }}</p>
+
+        <a href="/actu/delete/{{ a.id }}" class="btn btn-danger">Supprimer</a>
+
+    </div>
+</div>
+
+{% endfor %}
+
+{% endblock %}
